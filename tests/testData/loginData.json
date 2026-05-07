@@ -1,0 +1,12 @@
+[
+    {
+        "email":"chetan027kumar@gmail.com",
+        "password":100405,
+        "expected":"succcess"
+    },
+    {
+        "email":"chetan1458.be22@chitkara.edu.in",
+        "password":"1004",
+        "expeted":"fail"
+    }
+]
